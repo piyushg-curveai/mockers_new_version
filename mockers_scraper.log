@@ -1,0 +1,343 @@
+2025-08-06 13:33:55,823 - INFO - ====== WebDriver manager ======
+2025-08-06 13:33:57,294 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:34:00,738 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:34:03,273 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:34:05,009 - INFO - ✅ WebDriver initialized
+2025-08-06 13:34:05,011 - INFO - 
+📂 Processing subject: Physics (https://www.mockers.in/online/jee-main-practice-set-for-physics)
+2025-08-06 13:35:18,557 - ERROR - ❌ Error extracting topics from https://www.mockers.in/online/jee-main-practice-set-for-physics: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xf60fb9]
+	(No symbol) [0x0xff5ace]
+	(No symbol) [0x0x1010099]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:35:18,559 - INFO - 
+📂 Processing subject: Chemistry (https://www.mockers.in/online/jee-main-practice-set-for-chemistry)
+2025-08-06 13:35:18,566 - ERROR - ❌ Error extracting topics from https://www.mockers.in/online/jee-main-practice-set-for-chemistry: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xf60fb9]
+	(No symbol) [0x0xff5ace]
+	(No symbol) [0x0x1010099]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:35:18,567 - INFO - 
+📂 Processing subject: Maths (https://www.mockers.in/online/jee-main-practice-set-for-mathematics)
+2025-08-06 13:35:18,577 - ERROR - ❌ Error extracting topics from https://www.mockers.in/online/jee-main-practice-set-for-mathematics: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xf60fb9]
+	(No symbol) [0x0xff5ace]
+	(No symbol) [0x0x1010099]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:35:20,895 - INFO - 🛑 Browser closed.
+2025-08-06 13:41:18,339 - INFO - ====== WebDriver manager ======
+2025-08-06 13:41:20,031 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:41:21,513 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:41:23,083 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:41:24,658 - INFO - ✅ WebDriver initialized
+2025-08-06 13:41:24,659 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:42:31,111 - ERROR - ❌ Error extracting links from https://www.mockers.in/online/jee-main-practice-set-for-physics: Message: javascript error: Cannot read properties of null (reading 'innerHTML')
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xf888e9]
+	(No symbol) [0x0xf8aec3]
+	(No symbol) [0x0x10117b4]
+	(No symbol) [0x0xfef3ac]
+	(No symbol) [0x0x10107ba]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:42:31,111 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-chemistry
+2025-08-06 13:42:40,237 - ERROR - ❌ Error extracting links from https://www.mockers.in/online/jee-main-practice-set-for-chemistry: Message: javascript error: Cannot read properties of null (reading 'innerHTML')
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xf888e9]
+	(No symbol) [0x0xf8aec3]
+	(No symbol) [0x0x10117b4]
+	(No symbol) [0x0xfef3ac]
+	(No symbol) [0x0x10107ba]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:42:40,238 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-mathematics
+2025-08-06 13:42:53,239 - ERROR - ❌ Error extracting links from https://www.mockers.in/online/jee-main-practice-set-for-mathematics: Message: javascript error: Cannot read properties of null (reading 'innerHTML')
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xf888e9]
+	(No symbol) [0x0xf8aec3]
+	(No symbol) [0x0x10117b4]
+	(No symbol) [0x0xfef3ac]
+	(No symbol) [0x0x10107ba]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:42:55,651 - INFO - 🛑 Browser closed.
+2025-08-06 13:43:59,173 - INFO - ====== WebDriver manager ======
+2025-08-06 13:44:00,886 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:44:02,416 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:44:03,903 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:44:05,892 - INFO - ✅ WebDriver initialized
+2025-08-06 13:44:05,902 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:45:21,439 - ERROR - ❌ Error extracting links from https://www.mockers.in/online/jee-main-practice-set-for-physics: Message: no such element: Unable to locate element: {"method":"css selector","selector":".testStartBtn"}
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Stacktrace:
+	GetHandleVerifier [0x0x113ba83+63395]
+	GetHandleVerifier [0x0x113bac4+63460]
+	(No symbol) [0x0xf82113]
+	(No symbol) [0x0xfca85e]
+	(No symbol) [0x0xfcabfb]
+	(No symbol) [0x0xfc0081]
+	(No symbol) [0x0xfef3f4]
+	(No symbol) [0x0xfbffa4]
+	(No symbol) [0x0xfef624]
+	(No symbol) [0x0x10107ba]
+	(No symbol) [0x0xfef1a6]
+	(No symbol) [0x0xfbe7b2]
+	(No symbol) [0x0xfbf654]
+	GetHandleVerifier [0x0x13b8883+2672035]
+	GetHandleVerifier [0x0x13b3cba+2652634]
+	GetHandleVerifier [0x0x1162bca+223466]
+	GetHandleVerifier [0x0x1152cb8+158168]
+	GetHandleVerifier [0x0x115978d+185517]
+	GetHandleVerifier [0x0x1143b78+96408]
+	GetHandleVerifier [0x0x1143d02+96802]
+	GetHandleVerifier [0x0x112e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:45:21,440 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-chemistry
+2025-08-06 13:45:35,928 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000251DFA3AAB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f86ea32387c68c0f3da5e960cabf5b36
+2025-08-06 13:45:40,006 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000251DFA3BB30>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f86ea32387c68c0f3da5e960cabf5b36
+2025-08-06 13:45:44,057 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000251DFA3B950>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/f86ea32387c68c0f3da5e960cabf5b36
+2025-08-06 13:45:48,142 - INFO - 🛑 Browser closed.
+2025-08-06 13:47:11,417 - INFO - ====== WebDriver manager ======
+2025-08-06 13:47:13,047 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:47:15,406 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:47:17,415 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:47:18,872 - INFO - ✅ WebDriver initialized
+2025-08-06 13:47:18,872 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:48:37,371 - INFO - 🔗 Found 0 solutions links in: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:48:37,371 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-chemistry
+2025-08-06 13:48:58,997 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002513A5C7D10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7f57488b64e357d82f1751c63f5cbdd6
+2025-08-06 13:49:03,046 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002513A5C7AA0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7f57488b64e357d82f1751c63f5cbdd6
+2025-08-06 13:49:07,135 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002513A5C7680>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/7f57488b64e357d82f1751c63f5cbdd6
+2025-08-06 13:49:11,180 - INFO - 🛑 Browser closed.
+2025-08-06 13:50:02,068 - INFO - ====== WebDriver manager ======
+2025-08-06 13:50:03,985 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:50:05,863 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:50:07,664 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:50:09,281 - INFO - ✅ WebDriver initialized
+2025-08-06 13:50:09,283 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:51:27,058 - INFO - 🔗 Found 0 solutions links in: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:51:27,059 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-chemistry
+2025-08-06 13:56:29,258 - INFO - ====== WebDriver manager ======
+2025-08-06 13:56:30,902 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:56:32,411 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:56:33,900 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:56:36,250 - INFO - ✅ WebDriver initialized
+2025-08-06 13:56:36,251 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 13:57:17,038 - ERROR - ❌ Error extracting solution links from https://www.mockers.in/online/jee-main-practice-set-for-physics: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: Unable to receive message from renderer
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x52ba83+63395]
+	GetHandleVerifier [0x0x52bac4+63460]
+	(No symbol) [0x0x372113]
+	(No symbol) [0x0x362e6b]
+	(No symbol) [0x0x362ba1]
+	(No symbol) [0x0x361cd1]
+	(No symbol) [0x0x37eb43]
+	(No symbol) [0x0x400a9c]
+	(No symbol) [0x0x3df1a6]
+	(No symbol) [0x0x3ae7b2]
+	(No symbol) [0x0x3af654]
+	GetHandleVerifier [0x0x7a8883+2672035]
+	GetHandleVerifier [0x0x7a3cba+2652634]
+	GetHandleVerifier [0x0x552bca+223466]
+	GetHandleVerifier [0x0x542cb8+158168]
+	GetHandleVerifier [0x0x54978d+185517]
+	GetHandleVerifier [0x0x533b78+96408]
+	GetHandleVerifier [0x0x533d02+96802]
+	GetHandleVerifier [0x0x51e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:57:17,044 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-chemistry
+2025-08-06 13:57:17,666 - ERROR - ❌ Error extracting solution links from https://www.mockers.in/online/jee-main-practice-set-for-chemistry: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x52ba83+63395]
+	GetHandleVerifier [0x0x52bac4+63460]
+	(No symbol) [0x0x371f70]
+	(No symbol) [0x0x3adaa8]
+	(No symbol) [0x0x3df266]
+	(No symbol) [0x0x3dae65]
+	(No symbol) [0x0x3da3e6]
+	(No symbol) [0x0x343a45]
+	(No symbol) [0x0x343f9e]
+	(No symbol) [0x0x34442d]
+	GetHandleVerifier [0x0x7a8883+2672035]
+	GetHandleVerifier [0x0x7a3cba+2652634]
+	GetHandleVerifier [0x0x552bca+223466]
+	GetHandleVerifier [0x0x542cb8+158168]
+	GetHandleVerifier [0x0x54978d+185517]
+	(No symbol) [0x0x343710]
+	(No symbol) [0x0x342f1d]
+	GetHandleVerifier [0x0x8ddb9c+3938492]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:57:17,667 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-mathematics
+2025-08-06 13:57:17,669 - ERROR - ❌ Error extracting solution links from https://www.mockers.in/online/jee-main-practice-set-for-mathematics: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x52ba83+63395]
+	GetHandleVerifier [0x0x52bac4+63460]
+	(No symbol) [0x0x371f70]
+	(No symbol) [0x0x3adaa8]
+	(No symbol) [0x0x3df266]
+	(No symbol) [0x0x3dae65]
+	(No symbol) [0x0x3da3e6]
+	(No symbol) [0x0x343a45]
+	(No symbol) [0x0x343f9e]
+	(No symbol) [0x0x34442d]
+	GetHandleVerifier [0x0x7a8883+2672035]
+	GetHandleVerifier [0x0x7a3cba+2652634]
+	GetHandleVerifier [0x0x552bca+223466]
+	GetHandleVerifier [0x0x542cb8+158168]
+	GetHandleVerifier [0x0x54978d+185517]
+	(No symbol) [0x0x343710]
+	(No symbol) [0x0x342f1d]
+	GetHandleVerifier [0x0x8ddb9c+3938492]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 13:57:19,763 - INFO - 🛑 Browser closed.
+2025-08-06 14:31:32,492 - INFO - ====== WebDriver manager ======
+2025-08-06 14:31:33,836 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:31:35,149 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 14:31:36,375 - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 14:31:38,303 - INFO - ✅ WebDriver initialized
+2025-08-06 14:31:38,303 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 14:32:20,250 - INFO - 🔗 Found 0 solutions links in: https://www.mockers.in/online/jee-main-practice-set-for-physics
+2025-08-06 14:32:20,251 - INFO - 
+📂 Processing URL: https://www.mockers.in/online/jee-main-practice-set-for-chemistry
+2025-08-06 14:32:29,078 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000222D2BDB620>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e26a88fdbd2419728e040b6049b34a27
+2025-08-06 14:32:33,145 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000222D2BDB560>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e26a88fdbd2419728e040b6049b34a27
+2025-08-06 14:32:37,195 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000222D2BDBE90>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/e26a88fdbd2419728e040b6049b34a27
+2025-08-06 14:32:41,245 - INFO - 🛑 Browser closed.

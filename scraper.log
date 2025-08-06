@@ -1,0 +1,745 @@
+2025-08-05 19:02:20,931 - exam_scraper - INFO - 📥 Starting to scrape exam from: https://www.mockers.in/test-instruction-5/normaltest-35024
+2025-08-05 19:02:20,932 - WDM - INFO - ====== WebDriver manager ======
+2025-08-05 19:02:22,255 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:02:24,703 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:02:26,643 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-05 19:02:27,860 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-05 19:02:27,860 - exam_scraper - INFO - Extracting test title...
+2025-08-05 19:02:39,740 - exam_scraper - INFO - 📥 Starting to scrape exam from: https://www.mockers.in/test-instruction-5/normaltest-35024
+2025-08-05 19:02:39,741 - WDM - INFO - ====== WebDriver manager ======
+2025-08-05 19:02:41,035 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:02:42,800 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:02:44,540 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-05 19:02:45,762 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-05 19:02:45,762 - exam_scraper - INFO - Extracting test title...
+2025-08-05 19:03:12,723 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-05 19:03:17,870 - exam_scraper - INFO - Clicked Start button
+2025-08-05 19:03:18,065 - exam_scraper - INFO - Clicking qNavigator1-552597
+2025-08-05 19:03:19,928 - exam_scraper - INFO - Screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_questions\Inverse Trigonometric Functions Test - 29\Q_1.png
+2025-08-05 19:03:19,929 - exam_scraper - INFO - Clicking qNavigator1-552598
+2025-08-05 19:03:21,679 - exam_scraper - INFO - Screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_questions\Inverse Trigonometric Functions Test - 29\Q_2.png
+2025-08-05 19:03:21,679 - exam_scraper - INFO - Clicking qNavigator1-552599
+2025-08-05 19:03:23,422 - exam_scraper - INFO - Screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_questions\Inverse Trigonometric Functions Test - 29\Q_3.png
+2025-08-05 19:03:23,422 - exam_scraper - INFO - Clicking qNavigator1-552600
+2025-08-05 19:03:25,198 - exam_scraper - INFO - Screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_questions\Inverse Trigonometric Functions Test - 29\Q_4.png
+2025-08-05 19:03:25,200 - exam_scraper - INFO - Clicking qNavigator1-552601
+2025-08-05 19:05:52,608 - WDM - INFO - ====== WebDriver manager ======
+2025-08-05 19:05:54,022 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:05:55,678 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:05:57,643 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-05 19:05:58,900 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-05 19:05:58,902 - exam_scraper - INFO - Extracting test title...
+2025-08-05 19:07:18,591 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-05 19:07:21,488 - exam_scraper - INFO - WebDriver closed
+2025-08-05 19:07:21,501 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-05 19:07:21,506 - WDM - INFO - ====== WebDriver manager ======
+2025-08-05 19:07:23,850 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:07:25,342 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:07:26,924 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-05 19:07:29,579 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-05 19:07:29,596 - exam_scraper - INFO - Extracting test title...
+2025-08-05 19:07:37,433 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-05 19:07:37,829 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-05 19:07:41,693 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_1.png
+2025-08-05 19:07:41,886 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-05 19:07:41,888 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-05 19:07:45,317 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_2.png
+2025-08-05 19:07:45,549 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-05 19:07:45,550 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-05 19:07:48,858 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_3.png
+2025-08-05 19:07:49,030 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-05 19:07:49,031 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-05 19:07:52,338 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_4.png
+2025-08-05 19:07:52,494 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-05 19:07:52,495 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-05 19:07:55,630 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_5.png
+2025-08-05 19:07:55,747 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-05 19:07:55,748 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-05 19:07:58,977 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_6.png
+2025-08-05 19:07:59,276 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-05 19:07:59,278 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-05 19:08:02,873 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_7.png
+2025-08-05 19:08:02,997 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-05 19:08:02,998 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-05 19:08:06,230 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_8.png
+2025-08-05 19:08:06,320 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-05 19:08:06,321 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-05 19:08:09,682 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_9.png
+2025-08-05 19:08:10,007 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-05 19:08:10,012 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-05 19:08:13,413 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_10.png
+2025-08-05 19:08:13,545 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-05 19:08:15,821 - exam_scraper - INFO - WebDriver closed
+2025-08-05 19:08:15,821 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-05 19:08:18,822 - WDM - INFO - ====== WebDriver manager ======
+2025-08-05 19:08:20,744 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:08:22,190 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:08:25,642 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-05 19:08:29,383 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-05 19:08:29,410 - exam_scraper - INFO - Extracting test title...
+2025-08-05 19:08:47,254 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-05 19:08:59,428 - exam_scraper - INFO - WebDriver closed
+2025-08-05 19:08:59,472 - exam_scraper - INFO - 📥 Starting to scrape exam: Conic Section Test - 56
+2025-08-05 19:08:59,473 - WDM - INFO - ====== WebDriver manager ======
+2025-08-05 19:09:15,099 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:09:16,778 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-05 19:09:18,643 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-05 19:09:21,383 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-05 19:09:21,397 - exam_scraper - INFO - Extracting test title...
+2025-08-05 19:09:28,308 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-05 19:09:33,672 - exam_scraper - INFO - Clicking navigator1-554105
+2025-08-05 19:09:44,667 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_1.png
+2025-08-05 19:09:45,728 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-05 19:09:45,755 - exam_scraper - INFO - Clicking navigator1-554106
+2025-08-05 19:10:02,420 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_2.png
+2025-08-05 19:10:03,990 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-05 19:10:04,008 - exam_scraper - INFO - Clicking navigator1-554107
+2025-08-05 19:10:10,660 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_3.png
+2025-08-05 19:10:12,690 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-05 19:10:12,828 - exam_scraper - INFO - Clicking navigator1-554108
+2025-08-05 19:10:20,279 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_4.png
+2025-08-05 19:10:22,971 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-05 19:10:22,990 - exam_scraper - INFO - Clicking navigator1-554109
+2025-08-05 19:10:30,503 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_5.png
+2025-08-05 19:10:32,584 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-05 19:10:32,599 - exam_scraper - INFO - Clicking navigator1-554110
+2025-08-05 19:10:39,810 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_6.png
+2025-08-05 19:10:40,555 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-05 19:10:40,577 - exam_scraper - INFO - Clicking navigator1-554111
+2025-08-05 19:10:47,739 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_7.png
+2025-08-05 19:10:49,280 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-05 19:10:49,299 - exam_scraper - INFO - Clicking navigator1-554112
+2025-08-05 19:10:56,288 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_8.png
+2025-08-05 19:10:56,724 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-05 19:10:56,738 - exam_scraper - INFO - Clicking navigator1-554113
+2025-08-05 19:11:02,225 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_9.png
+2025-08-05 19:11:02,917 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-05 19:11:02,932 - exam_scraper - INFO - Clicking navigator1-554114
+2025-08-05 19:11:07,880 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_10.png
+2025-08-05 19:11:08,963 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-05 19:12:21,054 - exam_scraper - INFO - WebDriver closed
+2025-08-05 19:12:21,067 - exam_scraper - INFO - ✅ Scraping completed: Conic Section Test - 56
+2025-08-05 19:12:24,079 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:27:48,004 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:27:54,497 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:27:56,764 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:27:59,380 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:28:01,668 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:28:01,680 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:28:20,011 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:28:21,334 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:28:23,773 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:28:26,226 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:28:27,643 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:28:27,643 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:28:47,980 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:29:27,972 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:29:27,984 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:29:27,994 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:29:36,566 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:29:38,184 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:29:39,722 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:29:42,072 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:29:42,082 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:29:49,668 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:29:52,584 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 12:30:11,991 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 12:30:13,917 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_1.png
+2025-08-06 12:30:14,686 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:30:14,704 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 12:30:18,428 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 12:30:21,093 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_2.png
+2025-08-06 12:30:22,037 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:30:22,052 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 12:30:26,378 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 12:30:28,316 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_3.png
+2025-08-06 12:30:29,465 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:30:29,476 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 12:30:39,940 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 12:30:41,938 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_4.png
+2025-08-06 12:30:42,618 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:30:42,640 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 12:30:47,041 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 12:30:49,176 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_5.png
+2025-08-06 12:30:50,062 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:30:50,069 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 12:30:54,777 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 12:30:56,897 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_6.png
+2025-08-06 12:30:58,280 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:30:58,291 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 12:31:06,626 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 12:31:08,838 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_7.png
+2025-08-06 12:31:09,807 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 12:31:09,829 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 12:31:13,571 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_8.png
+2025-08-06 12:31:15,930 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_8.png
+2025-08-06 12:31:16,953 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 12:31:16,966 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-06 12:31:20,566 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_9.png
+2025-08-06 12:31:22,628 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_9.png
+2025-08-06 12:31:23,693 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 12:31:23,715 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-06 12:31:27,653 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_10.png
+2025-08-06 12:31:29,414 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\ANS_10.png
+2025-08-06 12:31:30,073 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 12:31:57,608 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:31:57,616 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:32:00,674 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:32:07,162 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:32:08,808 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:32:10,674 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:32:13,105 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:32:13,123 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:32:19,752 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 12:32:39,206 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:32:39,218 - exam_scraper - INFO - 📥 Starting to scrape exam: Conic Section Test - 56
+2025-08-06 12:32:39,231 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:32:46,129 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:32:47,719 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:32:49,215 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:32:51,502 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:32:51,521 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:32:57,946 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 12:33:02,258 - exam_scraper - INFO - Clicking navigator1-554105
+2025-08-06 12:33:17,676 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_1.png
+2025-08-06 12:33:19,577 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_1.png
+2025-08-06 12:33:20,148 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:33:20,163 - exam_scraper - INFO - Clicking navigator1-554106
+2025-08-06 12:33:24,797 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_2.png
+2025-08-06 12:33:26,570 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_2.png
+2025-08-06 12:33:26,998 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:33:27,004 - exam_scraper - INFO - Clicking navigator1-554107
+2025-08-06 12:33:30,415 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_3.png
+2025-08-06 12:33:32,707 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_3.png
+2025-08-06 12:33:33,020 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:33:33,032 - exam_scraper - INFO - Clicking navigator1-554108
+2025-08-06 12:33:37,185 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_4.png
+2025-08-06 12:33:39,050 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_4.png
+2025-08-06 12:33:40,429 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:33:40,456 - exam_scraper - INFO - Clicking navigator1-554109
+2025-08-06 12:33:44,782 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_5.png
+2025-08-06 12:33:47,205 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_5.png
+2025-08-06 12:33:48,147 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:33:48,160 - exam_scraper - INFO - Clicking navigator1-554110
+2025-08-06 12:33:52,660 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_6.png
+2025-08-06 12:33:54,840 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_6.png
+2025-08-06 12:33:55,076 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:33:55,087 - exam_scraper - INFO - Clicking navigator1-554111
+2025-08-06 12:33:59,235 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_7.png
+2025-08-06 12:34:01,217 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_7.png
+2025-08-06 12:34:01,854 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 12:34:01,865 - exam_scraper - INFO - Clicking navigator1-554112
+2025-08-06 12:34:05,655 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_8.png
+2025-08-06 12:34:11,215 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_8.png
+2025-08-06 12:34:12,035 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 12:34:12,046 - exam_scraper - INFO - Clicking navigator1-554113
+2025-08-06 12:34:16,437 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_9.png
+2025-08-06 12:34:18,357 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_9.png
+2025-08-06 12:34:19,767 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 12:34:19,781 - exam_scraper - INFO - Clicking navigator1-554114
+2025-08-06 12:34:23,762 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_10.png
+2025-08-06 12:34:26,137 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\ANS_10.png
+2025-08-06 12:34:26,950 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 12:37:18,334 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:37:24,618 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:37:26,192 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:37:27,830 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:37:30,258 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:37:30,297 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:37:37,035 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:38:49,229 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:38:49,237 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:38:49,238 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:38:56,541 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:38:58,081 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:39:02,131 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:39:03,593 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:39:03,607 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:39:22,982 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:39:23,298 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 12:39:25,429 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 12:39:26,576 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 12:39:26,669 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:39:26,670 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 12:39:28,842 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 12:39:30,011 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 12:39:30,080 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:39:30,081 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 12:39:32,468 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 12:39:33,675 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 12:39:33,804 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:39:33,805 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 12:39:36,130 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 12:39:37,263 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 12:39:37,390 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:39:37,390 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 12:39:39,549 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 12:39:40,671 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 12:39:40,760 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:39:40,760 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 12:39:42,856 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 12:39:43,989 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 12:39:44,076 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:39:44,076 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 12:39:46,175 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 12:39:47,316 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_7.png
+2025-08-06 12:39:47,369 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 12:39:47,371 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 12:39:49,446 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_8.png
+2025-08-06 12:39:50,573 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_8.png
+2025-08-06 12:39:50,645 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 12:39:50,645 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-06 12:39:52,733 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_9.png
+2025-08-06 12:39:53,862 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_9.png
+2025-08-06 12:39:53,937 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 12:39:53,938 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-06 12:39:55,998 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_10.png
+2025-08-06 12:39:57,136 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_10.png
+2025-08-06 12:39:57,209 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 12:39:59,479 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:39:59,479 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:40:02,480 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:40:03,673 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:40:05,194 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:40:06,669 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:40:08,041 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:40:08,041 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:40:14,326 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 12:40:16,696 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:40:16,696 - exam_scraper - INFO - 📥 Starting to scrape exam: Conic Section Test - 56
+2025-08-06 12:40:16,698 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:40:18,131 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:40:19,608 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:40:21,167 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:40:22,634 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:40:22,635 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:40:27,932 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 12:40:28,141 - exam_scraper - INFO - Clicking navigator1-554105
+2025-08-06 12:40:30,330 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_1.png
+2025-08-06 12:40:31,559 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_1.png
+2025-08-06 12:40:31,655 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:40:31,656 - exam_scraper - INFO - Clicking navigator1-554106
+2025-08-06 12:40:33,985 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_2.png
+2025-08-06 12:40:35,152 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_2.png
+2025-08-06 12:40:35,233 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:40:35,234 - exam_scraper - INFO - Clicking navigator1-554107
+2025-08-06 12:40:37,527 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_3.png
+2025-08-06 12:40:38,719 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_3.png
+2025-08-06 12:40:38,776 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:40:38,777 - exam_scraper - INFO - Clicking navigator1-554108
+2025-08-06 12:40:40,886 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_4.png
+2025-08-06 12:40:42,090 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_4.png
+2025-08-06 12:40:42,270 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:40:42,271 - exam_scraper - INFO - Clicking navigator1-554109
+2025-08-06 12:40:44,541 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_5.png
+2025-08-06 12:40:45,733 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_5.png
+2025-08-06 12:40:45,810 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:40:45,810 - exam_scraper - INFO - Clicking navigator1-554110
+2025-08-06 12:40:48,007 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_6.png
+2025-08-06 12:40:49,166 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_6.png
+2025-08-06 12:40:49,269 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:40:49,269 - exam_scraper - INFO - Clicking navigator1-554111
+2025-08-06 12:40:51,524 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_7.png
+2025-08-06 12:40:52,873 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_7.png
+2025-08-06 12:40:53,449 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 12:40:53,453 - exam_scraper - INFO - Clicking navigator1-554112
+2025-08-06 12:46:14,559 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:46:16,263 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:46:17,814 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:46:19,279 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:46:21,183 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:46:21,183 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:46:31,588 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:46:34,400 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:46:34,401 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:46:34,402 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:46:36,193 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:46:37,700 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:46:39,207 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:46:40,781 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:46:40,782 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:46:46,411 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:46:46,764 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 12:46:48,989 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 12:46:49,196 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 12:46:49,346 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:46:49,346 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 12:46:51,612 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 12:46:51,819 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 12:46:51,931 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:46:51,932 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 12:46:54,247 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 12:46:54,436 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 12:46:54,550 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:46:54,550 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 12:46:56,961 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 12:46:57,187 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 12:46:57,316 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:46:57,317 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 12:46:59,571 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 12:46:59,748 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 12:46:59,843 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:46:59,843 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 12:47:02,065 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 12:47:02,269 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 12:47:02,386 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:47:02,386 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 12:47:04,592 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 12:47:04,763 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_7.png
+2025-08-06 12:47:04,824 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 12:47:04,825 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 12:47:07,008 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_8.png
+2025-08-06 12:47:07,207 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_8.png
+2025-08-06 12:47:07,297 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 12:47:07,297 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-06 12:47:09,509 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_9.png
+2025-08-06 12:47:09,740 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_9.png
+2025-08-06 12:47:09,834 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 12:47:09,835 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-06 12:47:12,062 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_10.png
+2025-08-06 12:47:12,244 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_10.png
+2025-08-06 12:47:12,324 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 12:47:14,736 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:47:14,736 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:47:17,737 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:47:19,364 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:47:20,856 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:47:22,384 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:47:24,029 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:47:24,030 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:47:36,417 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 12:47:38,820 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:47:38,820 - exam_scraper - INFO - 📥 Starting to scrape exam: Conic Section Test - 56
+2025-08-06 12:47:38,821 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:47:40,458 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:47:42,043 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:47:43,521 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:47:45,093 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:47:45,094 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:47:56,309 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 12:47:56,571 - exam_scraper - INFO - Clicking navigator1-554105
+2025-08-06 12:47:58,813 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_1.png
+2025-08-06 12:47:59,030 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_1.png
+2025-08-06 12:47:59,136 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:47:59,136 - exam_scraper - INFO - Clicking navigator1-554106
+2025-08-06 12:48:01,465 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_2.png
+2025-08-06 12:48:01,661 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_2.png
+2025-08-06 12:48:01,746 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:48:01,746 - exam_scraper - INFO - Clicking navigator1-554107
+2025-08-06 12:48:04,064 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_3.png
+2025-08-06 12:48:04,256 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_3.png
+2025-08-06 12:48:04,318 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:48:04,318 - exam_scraper - INFO - Clicking navigator1-554108
+2025-08-06 12:48:06,656 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_4.png
+2025-08-06 12:48:06,854 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_4.png
+2025-08-06 12:48:06,953 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:48:06,953 - exam_scraper - INFO - Clicking navigator1-554109
+2025-08-06 12:48:09,179 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_5.png
+2025-08-06 12:48:09,353 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_5.png
+2025-08-06 12:48:09,426 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:48:09,426 - exam_scraper - INFO - Clicking navigator1-554110
+2025-08-06 12:48:11,611 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_6.png
+2025-08-06 12:48:11,782 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_6.png
+2025-08-06 12:48:11,849 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:48:11,850 - exam_scraper - INFO - Clicking navigator1-554111
+2025-08-06 12:48:14,083 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_7.png
+2025-08-06 12:48:14,627 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_7.png
+2025-08-06 12:48:14,734 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 12:48:14,734 - exam_scraper - INFO - Clicking navigator1-554112
+2025-08-06 12:48:16,926 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_8.png
+2025-08-06 12:48:17,113 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_8.png
+2025-08-06 12:48:17,195 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 12:48:17,196 - exam_scraper - INFO - Clicking navigator1-554113
+2025-08-06 12:48:19,476 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_9.png
+2025-08-06 12:48:19,715 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_9.png
+2025-08-06 12:48:19,826 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 12:48:19,826 - exam_scraper - INFO - Clicking navigator1-554114
+2025-08-06 12:48:22,162 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\questions\Q_10.png
+2025-08-06 12:48:22,629 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Conic Section Test - 56\answers\ANS_10.png
+2025-08-06 12:48:22,792 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 12:48:25,251 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:48:25,252 - exam_scraper - INFO - ✅ Scraping completed: Conic Section Test - 56
+2025-08-06 12:48:28,253 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:48:30,145 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:48:32,799 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:48:34,333 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:48:36,794 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:48:36,795 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:51:11,471 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:51:13,725 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:51:15,413 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:51:17,281 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:51:19,031 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:51:19,036 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:51:25,062 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:51:27,689 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:51:27,691 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:51:27,691 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:51:29,355 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:51:30,825 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:51:32,345 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:51:33,991 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:51:33,992 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:51:40,114 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:51:40,419 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 12:51:42,668 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 12:51:42,948 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 12:51:43,053 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:51:43,053 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 12:51:45,387 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 12:51:45,886 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 12:51:45,988 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:51:45,990 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 12:51:48,518 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 12:51:48,718 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 12:51:48,829 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:51:48,830 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 12:51:51,259 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 12:51:51,453 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 12:51:51,594 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:51:51,595 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 12:51:53,852 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 12:51:54,031 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 12:51:54,133 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:51:54,133 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 12:51:56,497 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 12:51:56,708 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 12:51:56,808 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:51:56,808 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 12:54:12,897 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:54:15,649 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:54:17,175 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:54:18,724 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:54:20,306 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:54:20,309 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:54:26,319 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:54:28,774 - exam_scraper - INFO - WebDriver closed
+2025-08-06 12:54:28,775 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:54:28,779 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 12:54:30,800 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:54:32,352 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 12:54:34,036 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 12:54:36,218 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 12:54:36,223 - exam_scraper - INFO - Extracting test title...
+2025-08-06 12:54:51,772 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 12:54:53,121 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 12:54:55,585 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 12:54:56,078 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 12:54:56,294 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 12:54:56,295 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 12:54:58,688 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 12:54:58,895 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 12:54:58,966 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 12:54:58,967 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 12:55:01,506 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 12:55:01,883 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 12:55:01,985 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 12:55:01,986 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 12:55:04,296 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 12:55:04,491 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 12:55:04,626 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 12:55:04,627 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 12:55:07,044 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 12:55:07,220 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 12:55:07,366 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 12:55:07,367 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 12:55:09,755 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 12:55:09,935 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 12:55:10,039 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 12:55:10,040 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 12:55:12,413 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 13:00:02,130 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:00:03,637 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:00:05,147 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:00:06,620 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:00:08,468 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:00:08,472 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:00:15,699 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:00:18,170 - exam_scraper - INFO - WebDriver closed
+2025-08-06 13:00:18,170 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:00:18,171 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:00:19,949 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:00:21,513 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:00:23,107 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:00:24,626 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:00:24,626 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:00:30,816 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:00:31,074 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 13:00:33,336 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 13:00:33,554 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 13:00:33,695 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 13:00:33,696 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 13:00:35,977 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 13:00:36,392 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 13:00:36,507 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 13:00:36,508 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 13:00:39,136 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 13:00:39,427 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 13:00:39,535 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 13:00:39,536 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 13:00:41,955 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 13:00:42,195 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 13:00:42,525 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 13:00:42,542 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 13:00:44,838 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 13:00:45,034 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 13:00:45,141 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 13:00:45,142 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 13:00:47,496 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 13:00:47,734 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 13:00:47,852 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 13:00:47,852 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 13:00:50,080 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 13:00:50,323 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_7.png
+2025-08-06 13:00:50,386 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 13:00:50,387 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 13:04:59,161 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:05:00,799 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:05:02,285 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:05:03,767 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:05:05,463 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:05:05,464 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:05:15,021 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:05:17,396 - exam_scraper - INFO - WebDriver closed
+2025-08-06 13:05:17,396 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:05:17,397 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:05:19,030 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:05:20,539 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:05:22,075 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:05:23,706 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:05:23,706 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:05:29,563 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:05:29,835 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 13:05:32,055 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 13:05:32,262 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 13:05:32,354 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 13:05:32,354 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 13:05:34,876 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 13:05:35,170 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 13:05:35,290 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 13:05:35,291 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 13:05:37,576 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 13:05:37,790 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 13:05:37,981 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 13:05:37,985 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 13:05:40,394 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 13:05:40,627 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 13:05:40,788 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 13:05:40,789 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 13:05:43,278 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 13:05:43,772 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 13:05:43,906 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 13:05:43,907 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 13:05:46,371 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 13:05:47,015 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 13:05:47,342 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 13:05:47,343 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 13:07:45,649 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:07:47,268 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:07:48,819 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:07:50,319 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:07:51,921 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:07:51,922 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:07:57,777 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:08:00,351 - exam_scraper - INFO - WebDriver closed
+2025-08-06 13:08:00,352 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:08:00,352 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:08:02,085 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:08:03,570 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:08:05,057 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:08:06,849 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:08:06,854 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:08:12,677 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:08:12,911 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 13:08:15,175 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 13:08:15,341 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 13:08:15,434 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 13:08:15,434 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 13:08:17,700 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 13:08:17,949 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 13:08:18,025 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 13:08:18,025 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 13:08:20,257 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 13:08:20,428 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 13:08:20,523 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 13:08:20,523 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 13:08:22,881 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 13:08:23,319 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 13:08:23,431 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 13:08:23,432 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 13:08:25,690 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 13:08:25,869 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 13:08:25,966 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 13:08:25,967 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 13:08:28,325 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 13:08:28,490 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 13:08:28,576 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 13:08:28,577 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 13:08:30,844 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 13:08:31,048 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_7.png
+2025-08-06 13:08:31,122 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 13:08:31,123 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 13:08:33,322 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_8.png
+2025-08-06 13:08:33,489 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_8.png
+2025-08-06 13:08:33,556 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 13:08:33,557 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-06 13:08:35,889 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_9.png
+2025-08-06 13:08:36,143 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_9.png
+2025-08-06 13:08:36,249 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 13:08:36,250 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-06 13:08:38,762 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_10.png
+2025-08-06 13:08:38,997 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_10.png
+2025-08-06 13:08:39,106 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 13:08:41,536 - exam_scraper - INFO - WebDriver closed
+2025-08-06 13:08:41,536 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:08:44,539 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:08:46,094 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:08:47,570 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:08:49,039 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:08:50,497 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:08:50,497 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:08:55,901 - exam_scraper - INFO - Test title found: Conic Section Test - 56
+2025-08-06 13:08:58,317 - exam_scraper - INFO - WebDriver closed
+2025-08-06 13:08:58,317 - exam_scraper - INFO - 📥 Starting to scrape exam: Conic Section Test - 56
+2025-08-06 13:08:58,319 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:11:39,056 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:11:40,690 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:11:42,230 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:11:43,744 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:11:45,369 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:11:45,376 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:11:52,699 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:11:55,155 - exam_scraper - INFO - WebDriver closed
+2025-08-06 13:11:55,155 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:11:55,156 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 13:11:56,708 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:11:58,356 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 13:11:59,862 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 13:12:01,426 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 13:12:01,427 - exam_scraper - INFO - Extracting test title...
+2025-08-06 13:12:06,717 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 13:12:06,983 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 13:12:09,301 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 13:12:09,614 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 13:12:09,734 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 13:12:09,734 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 13:12:12,163 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 13:12:12,606 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 13:12:12,772 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 13:12:12,772 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 13:12:15,051 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 13:12:15,253 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 13:12:15,362 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 13:12:15,363 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 13:12:17,795 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 13:12:17,991 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 13:12:18,102 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 13:12:18,102 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 13:12:20,351 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 13:12:20,564 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 13:12:20,734 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 13:12:20,745 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 13:12:23,246 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 13:12:23,501 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 13:12:23,652 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 13:12:23,653 - exam_scraper - INFO - Clicking navigator1-552603
