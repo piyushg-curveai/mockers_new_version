@@ -13,7 +13,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException
 from webdriver_manager.chrome import ChromeDriverManager
-from ans import urls  # Adjust your import path for URLs
+from scrapping_links_data.chapter_wise import urls  # Adjust your import path for URLs
 
 # Ensure Unicode output
 sys.stdout.reconfigure(encoding="utf-8")
@@ -392,10 +392,10 @@ def main():
 
             # Step 2: Build expected paths
             screenshots_folder = os.path.join(
-                os.getcwd(), "ModelPapers_Solutions", title
+                os.getcwd(), "ModelPapers_Solutions_chapterwise", title
             )
             json_file_path = os.path.join(
-                os.getcwd(), "ModelPapers_JSON", f"{title}.json"
+                os.getcwd(), "ModelPapers__chapterwise_JSON", f"{title}.json"
             )
 
             # Step 3: If both exist, skip scraping

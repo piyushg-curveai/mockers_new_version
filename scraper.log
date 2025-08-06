@@ -743,3 +743,601 @@
 2025-08-06 13:12:23,501 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_Solutions\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
 2025-08-06 13:12:23,652 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
 2025-08-06 13:12:23,653 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 15:51:56,336 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 15:51:58,032 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:51:59,516 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:52:01,096 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 15:52:02,713 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 15:52:02,713 - exam_scraper - INFO - Extracting test title...
+2025-08-06 15:52:16,354 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 15:52:18,823 - exam_scraper - INFO - WebDriver closed
+2025-08-06 15:52:18,823 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 15:52:18,824 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 15:52:20,010 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:52:21,584 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:52:23,686 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 15:52:25,091 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 15:52:25,091 - exam_scraper - INFO - Extracting test title...
+2025-08-06 15:52:30,412 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 15:52:30,636 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 15:52:32,766 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 15:52:32,916 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 15:52:32,988 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 15:52:32,988 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 15:52:35,078 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 15:52:35,240 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 15:52:35,290 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 15:52:35,291 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 15:52:37,376 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 15:52:37,548 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 15:52:37,663 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 15:52:37,663 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 15:52:40,010 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 15:52:40,176 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 15:52:40,385 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 15:52:40,386 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 15:52:42,472 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 15:52:42,626 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 15:52:42,718 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 15:52:42,718 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 15:52:44,811 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 15:52:44,977 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 15:52:45,082 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 15:52:45,082 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 15:52:47,233 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 15:52:47,428 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_7.png
+2025-08-06 15:52:47,484 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 15:52:47,484 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 15:52:49,569 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_8.png
+2025-08-06 15:52:49,720 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_8.png
+2025-08-06 15:52:49,799 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 15:52:49,799 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-06 15:52:51,949 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_9.png
+2025-08-06 15:52:52,125 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_9.png
+2025-08-06 15:52:52,194 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 15:52:52,194 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-06 15:52:54,339 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_10.png
+2025-08-06 15:52:54,576 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_10.png
+2025-08-06 15:52:54,746 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 15:52:57,071 - exam_scraper - INFO - WebDriver closed
+2025-08-06 15:52:57,072 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-06 15:53:00,074 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 15:53:01,325 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:53:02,783 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:53:04,243 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 15:53:05,650 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 15:53:05,650 - exam_scraper - INFO - Extracting test title...
+2025-08-06 15:59:54,204 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 15:59:55,444 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:59:56,965 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 15:59:58,572 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:00:00,056 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:00:00,056 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:00:06,297 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:00:08,862 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:00:08,862 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:00:08,864 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:00:10,053 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:00:11,630 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:00:13,747 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:00:15,064 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:00:15,065 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:00:21,383 - exam_scraper - ERROR - Failed to extract test title: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:21,384 - exam_scraper - WARNING - extract_test_title failed (attempt 1/3): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:24,385 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:00:24,387 - exam_scraper - ERROR - Failed to extract test title: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:24,387 - exam_scraper - WARNING - extract_test_title failed (attempt 2/3): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:27,388 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:00:27,390 - exam_scraper - ERROR - Failed to extract test title: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:27,391 - exam_scraper - WARNING - extract_test_title failed (attempt 3/3): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:30,392 - exam_scraper - ERROR - extract_test_title failed after 3 attempts.
+2025-08-06 16:00:30,392 - exam_scraper - WARNING - Using fallback folder name.
+2025-08-06 16:00:30,394 - exam_scraper - ERROR - Failed to extract question IDs: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:30,394 - exam_scraper - WARNING - extract_question_ids failed (attempt 1/3): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:33,397 - exam_scraper - ERROR - Failed to extract question IDs: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:33,397 - exam_scraper - WARNING - extract_question_ids failed (attempt 2/3): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:36,400 - exam_scraper - ERROR - Failed to extract question IDs: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:36,400 - exam_scraper - WARNING - extract_question_ids failed (attempt 3/3): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x66ba83+63395]
+	GetHandleVerifier [0x0x66bac4+63460]
+	(No symbol) [0x0x4b2113]
+	(No symbol) [0x0x490fb9]
+	(No symbol) [0x0x525ace]
+	(No symbol) [0x0x540099]
+	(No symbol) [0x0x51f1a6]
+	(No symbol) [0x0x4ee7b2]
+	(No symbol) [0x0x4ef654]
+	GetHandleVerifier [0x0x8e8883+2672035]
+	GetHandleVerifier [0x0x8e3cba+2652634]
+	GetHandleVerifier [0x0x692bca+223466]
+	GetHandleVerifier [0x0x682cb8+158168]
+	GetHandleVerifier [0x0x68978d+185517]
+	GetHandleVerifier [0x0x673b78+96408]
+	GetHandleVerifier [0x0x673d02+96802]
+	GetHandleVerifier [0x0x65e90a+9770]
+	BaseThreadInitThunk [0x0x76015d49+25]
+	RtlInitializeExceptionChain [0x0x771ad2fb+107]
+	RtlGetAppContainerNamedObjectPath [0x0x771ad281+561]
+
+2025-08-06 16:00:39,401 - exam_scraper - ERROR - extract_question_ids failed after 3 attempts.
+2025-08-06 16:00:39,401 - exam_scraper - ERROR - ❌ Attempt 1/3 failed for https://www.mockers.in/test-solution2/test-35024: 'NoneType' object is not iterable
+Traceback (most recent call last):
+  File "c:\Users\Dell\Desktop\Codes\mockers_v2\mock.py", line 411, in main
+    scraper.run_scraper()
+  File "c:\Users\Dell\Desktop\Codes\mockers_v2\mock.py", line 378, in run_scraper
+    for qid in ids:
+               ^^^
+TypeError: 'NoneType' object is not iterable
+2025-08-06 16:00:44,424 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:00:44,425 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:00:46,427 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:00:47,928 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:00:49,448 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:18:24,114 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:18:25,720 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:18:27,209 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:18:28,706 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:18:30,682 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:18:30,683 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:18:49,728 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:18:52,252 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:18:52,252 - exam_scraper - INFO - 📥 Starting to scrape exam: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:18:52,252 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:18:53,573 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:18:55,101 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:18:56,585 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:18:57,990 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:18:57,991 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:19:04,027 - exam_scraper - INFO - Test title found: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:19:04,283 - exam_scraper - INFO - Clicking navigator1-552597
+2025-08-06 16:19:06,388 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_1.png
+2025-08-06 16:19:06,545 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_1.png
+2025-08-06 16:19:06,633 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 16:19:06,634 - exam_scraper - INFO - Clicking navigator1-552598
+2025-08-06 16:19:09,248 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_2.png
+2025-08-06 16:19:09,440 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_2.png
+2025-08-06 16:19:09,534 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 16:19:09,535 - exam_scraper - INFO - Clicking navigator1-552599
+2025-08-06 16:19:11,680 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_3.png
+2025-08-06 16:19:11,913 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_3.png
+2025-08-06 16:19:12,103 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 16:19:12,103 - exam_scraper - INFO - Clicking navigator1-552600
+2025-08-06 16:19:14,502 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_4.png
+2025-08-06 16:19:14,688 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_4.png
+2025-08-06 16:19:14,814 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 16:19:14,815 - exam_scraper - INFO - Clicking navigator1-552601
+2025-08-06 16:19:17,133 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_5.png
+2025-08-06 16:19:17,300 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_5.png
+2025-08-06 16:19:17,395 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 16:19:17,395 - exam_scraper - INFO - Clicking navigator1-552602
+2025-08-06 16:19:19,597 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_6.png
+2025-08-06 16:19:19,809 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_6.png
+2025-08-06 16:19:20,026 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 16:19:20,027 - exam_scraper - INFO - Clicking navigator1-552603
+2025-08-06 16:19:22,200 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_7.png
+2025-08-06 16:19:22,536 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_7.png
+2025-08-06 16:19:22,592 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 16:19:22,593 - exam_scraper - INFO - Clicking navigator1-552604
+2025-08-06 16:19:24,707 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_8.png
+2025-08-06 16:19:24,889 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_8.png
+2025-08-06 16:19:24,956 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 16:19:24,956 - exam_scraper - INFO - Clicking navigator1-552605
+2025-08-06 16:19:27,266 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_9.png
+2025-08-06 16:19:27,476 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_9.png
+2025-08-06 16:19:27,548 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 16:19:27,548 - exam_scraper - INFO - Clicking navigator1-552606
+2025-08-06 16:19:29,712 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\questions\Q_10.png
+2025-08-06 16:19:29,866 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Inverse Trigonometric Functions Test - 29\answers\ANS_10.png
+2025-08-06 16:19:29,940 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 16:19:32,252 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:19:32,253 - exam_scraper - INFO - ✅ Scraping completed: Inverse Trigonometric Functions Test - 29
+2025-08-06 16:19:35,254 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:19:36,567 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:19:38,429 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:19:39,905 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:19:41,383 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:19:41,384 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:38:31,798 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:38:33,242 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:38:34,758 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:38:36,316 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:38:38,531 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:38:38,532 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:38:54,334 - exam_scraper - INFO - Test title found: Physics Test 258
+2025-08-06 16:38:56,963 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:38:56,963 - exam_scraper - INFO - 📥 Starting to scrape exam: Physics Test 258
+2025-08-06 16:38:56,964 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:38:58,352 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:38:59,822 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:39:01,313 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:39:02,729 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:39:02,730 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:39:08,421 - exam_scraper - INFO - Test title found: Physics Test 258
+2025-08-06 16:39:08,685 - exam_scraper - INFO - Clicking navigator1-1181917
+2025-08-06 16:39:10,871 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\questions\Q_1.png
+2025-08-06 16:39:11,105 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\answers\ANS_1.png
+2025-08-06 16:39:11,249 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 16:39:11,250 - exam_scraper - INFO - Clicking navigator1-1181918
+2025-08-06 16:39:13,498 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\questions\Q_2.png
+2025-08-06 16:39:13,689 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\answers\ANS_2.png
+2025-08-06 16:39:13,807 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 16:39:13,807 - exam_scraper - INFO - Clicking navigator1-1181919
+2025-08-06 16:39:16,032 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\questions\Q_3.png
+2025-08-06 16:39:16,224 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\answers\ANS_3.png
+2025-08-06 16:39:16,309 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 16:39:16,309 - exam_scraper - INFO - Clicking navigator1-1181920
+2025-08-06 16:39:18,429 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\questions\Q_4.png
+2025-08-06 16:39:18,641 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\answers\ANS_4.png
+2025-08-06 16:39:18,712 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 16:39:18,712 - exam_scraper - INFO - Clicking navigator1-1181921
+2025-08-06 16:39:20,839 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\questions\Q_5.png
+2025-08-06 16:39:31,129 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers\Physics Test 258\answers\ANS_5.png
+2025-08-06 16:39:31,309 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 16:39:31,309 - exam_scraper - INFO - Clicking navigator1-1181922
+2025-08-06 16:41:41,316 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:41:42,656 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:41:44,154 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:41:45,652 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:41:47,390 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:41:47,391 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:41:56,208 - exam_scraper - INFO - Test title found: Chemistry Test 261
+2025-08-06 16:41:58,813 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:41:58,813 - exam_scraper - INFO - 📥 Starting to scrape exam: Chemistry Test 261
+2025-08-06 16:41:58,814 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:42:00,238 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:42:01,721 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:42:03,249 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:42:04,674 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:42:04,675 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:42:10,468 - exam_scraper - INFO - Test title found: Chemistry Test 261
+2025-08-06 16:42:10,816 - exam_scraper - INFO - Clicking navigator1-1180856
+2025-08-06 16:42:12,896 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_1.png
+2025-08-06 16:42:13,066 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_1.png
+2025-08-06 16:42:13,161 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 16:42:13,162 - exam_scraper - INFO - Clicking navigator1-1180857
+2025-08-06 16:42:15,344 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_2.png
+2025-08-06 16:42:15,504 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_2.png
+2025-08-06 16:42:15,571 - exam_scraper - INFO - 📝 Saved answer metadata for question 2 in JSON.
+2025-08-06 16:42:15,572 - exam_scraper - INFO - Clicking navigator1-1180858
+2025-08-06 16:42:17,756 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_3.png
+2025-08-06 16:42:17,966 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_3.png
+2025-08-06 16:42:18,044 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 16:42:18,045 - exam_scraper - INFO - Clicking navigator1-1180859
+2025-08-06 16:42:20,257 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_4.png
+2025-08-06 16:42:20,652 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_4.png
+2025-08-06 16:42:20,785 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 16:42:20,785 - exam_scraper - INFO - Clicking navigator1-1180860
+2025-08-06 16:42:22,937 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_5.png
+2025-08-06 16:42:23,149 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_5.png
+2025-08-06 16:42:23,229 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 16:42:23,230 - exam_scraper - INFO - Clicking navigator1-1180861
+2025-08-06 16:42:25,386 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_6.png
+2025-08-06 16:42:25,630 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_6.png
+2025-08-06 16:42:25,710 - exam_scraper - INFO - 📝 Saved answer metadata for question 6 in JSON.
+2025-08-06 16:42:25,710 - exam_scraper - INFO - Clicking navigator1-1180862
+2025-08-06 16:42:27,872 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_7.png
+2025-08-06 16:42:28,029 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_7.png
+2025-08-06 16:42:28,124 - exam_scraper - INFO - 📝 Saved answer metadata for question 7 in JSON.
+2025-08-06 16:42:28,124 - exam_scraper - INFO - Clicking navigator1-1180866
+2025-08-06 16:42:30,273 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_8.png
+2025-08-06 16:42:30,428 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_8.png
+2025-08-06 16:42:30,499 - exam_scraper - INFO - 📝 Saved answer metadata for question 8 in JSON.
+2025-08-06 16:42:30,499 - exam_scraper - INFO - Clicking navigator1-1180868
+2025-08-06 16:42:32,818 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_9.png
+2025-08-06 16:42:32,998 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_9.png
+2025-08-06 16:42:33,094 - exam_scraper - INFO - 📝 Saved answer metadata for question 9 in JSON.
+2025-08-06 16:42:33,094 - exam_scraper - INFO - Clicking navigator1-1180869
+2025-08-06 16:42:35,256 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_10.png
+2025-08-06 16:42:35,410 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_10.png
+2025-08-06 16:42:35,498 - exam_scraper - INFO - 📝 Saved answer metadata for question 10 in JSON.
+2025-08-06 16:42:37,830 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:42:37,830 - exam_scraper - INFO - ✅ Scraping completed: Chemistry Test 261
+2025-08-06 16:42:40,832 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:42:42,194 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:42:43,670 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:42:45,588 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:42:47,871 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:42:47,873 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:47:19,823 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:47:21,911 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:47:23,523 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:47:25,105 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:47:27,573 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:47:27,574 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:47:33,993 - exam_scraper - INFO - Test title found: Chemistry Test 261
+2025-08-06 16:47:36,681 - exam_scraper - INFO - WebDriver closed
+2025-08-06 16:47:36,682 - exam_scraper - INFO - 📥 Starting to scrape exam: Chemistry Test 261
+2025-08-06 16:47:36,683 - WDM - INFO - ====== WebDriver manager ======
+2025-08-06 16:47:38,480 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:47:40,077 - WDM - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-06 16:47:41,692 - WDM - INFO - Driver [C:\Users\Dell\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/chromedriver.exe] found in cache
+2025-08-06 16:47:43,487 - exam_scraper - INFO - WebDriver (Chrome) initialized
+2025-08-06 16:47:43,488 - exam_scraper - INFO - Extracting test title...
+2025-08-06 16:47:49,400 - exam_scraper - INFO - Test title found: Chemistry Test 261
+2025-08-06 16:47:49,694 - exam_scraper - INFO - Clicking navigator1-1180856
+2025-08-06 16:47:51,896 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_1.png
+2025-08-06 16:47:52,065 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_1.png
+2025-08-06 16:47:52,160 - exam_scraper - INFO - 📝 Saved answer metadata for question 1 in JSON.
+2025-08-06 16:47:52,160 - exam_scraper - INFO - Clicking navigator1-1180857
+2025-08-06 16:47:54,370 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_2.png
+2025-08-06 16:47:54,550 - exam_scraper - WARNING - ⚠️ Screenshot file ANS_2.png missing or too small. Skipping this question.
+2025-08-06 16:47:54,551 - exam_scraper - INFO - Clicking navigator1-1180858
+2025-08-06 16:47:56,839 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_3.png
+2025-08-06 16:47:57,050 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_3.png
+2025-08-06 16:47:57,156 - exam_scraper - INFO - 📝 Saved answer metadata for question 3 in JSON.
+2025-08-06 16:47:57,157 - exam_scraper - INFO - Clicking navigator1-1180859
+2025-08-06 16:47:59,344 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_4.png
+2025-08-06 16:47:59,739 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_4.png
+2025-08-06 16:47:59,898 - exam_scraper - INFO - 📝 Saved answer metadata for question 4 in JSON.
+2025-08-06 16:47:59,898 - exam_scraper - INFO - Clicking navigator1-1180860
+2025-08-06 16:48:02,106 - exam_scraper - INFO - ✅ Question screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\questions\Q_5.png
+2025-08-06 16:48:12,335 - exam_scraper - INFO - ✅ Full solution screenshot saved: C:\Users\Dell\Desktop\Codes\mockers_v2\ModelPapers_chemistry\Chemistry Test 261\answers\ANS_5.png
+2025-08-06 16:48:12,394 - exam_scraper - INFO - 📝 Saved answer metadata for question 5 in JSON.
+2025-08-06 16:48:12,394 - exam_scraper - INFO - Clicking navigator1-1180861
