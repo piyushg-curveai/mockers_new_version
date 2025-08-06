@@ -3,7 +3,6 @@ import time
 from pathlib import Path
 import logging
 import re
-import json
 import sys
 from selenium import webdriver
 from selenium.webdriver.common.by import By
@@ -13,7 +12,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException
 from webdriver_manager.chrome import ChromeDriverManager
-from scrapping_links_data.chapter_wise import urls  # Adjust your import path for URLs
+from scrapping_links_data.Chemistry import urls  # Adjust your import path for URLs
 
 # Ensure Unicode output
 sys.stdout.reconfigure(encoding="utf-8")
@@ -59,7 +58,6 @@ def retry_on_exception(max_retries=3, delay=2, exceptions=(Exception,)):
 class ExamScraper:
     def __init__(self, url, folder_name=None):
         self.url = url
-        self.answers_data = []
         self.folder_name = folder_name or "Untitled"
 
         # ✅ Use custom user-data directory (AVOID default system path directly)
@@ -146,7 +144,7 @@ class ExamScraper:
             raise
 
     @retry_on_exception(max_retries=3, delay=2)
-    def take_screenshot_of_question_and_answer(self, button_id):
+    def take_screenshot_of_question(self, button_id):
         try:
             logger.info(f"Clicking {button_id}")
 
@@ -166,65 +164,90 @@ class ExamScraper:
                 EC.visibility_of_element_located((By.ID, qblock_id))
             )
 
-            # Step 3: Extract the question number (either from the content or fallback to qid)
+            # Step 3: Extract the question number from the "ques-no" div
+            question_number = None
             try:
-                number = (
-                    question_li.find_element(By.CSS_SELECTOR, ".ques-no h6 strong")
-                    .text.strip()
-                    .split("/")[0]
+                question_number_element = question_li.find_element(
+                    By.CSS_SELECTOR, ".ques-no h6 strong"
                 )
-            except:
+                question_number = question_number_element.text.strip().split("/")[
+                    0
+                ]  # Extract just the number
+            except Exception as e:
                 logger.warning(
                     f"❌ Could not extract question number for {qid}. Using fallback ID as number."
                 )
-                number = qid  # Fallback to qid if no valid number found
+                question_number = qid  # Fallback to qid if no valid number found
 
-            # Step 4: Remove the answer block and solution elements from the DOM before taking the screenshot of the question
+            # Step 4: Remove unwanted elements from DOM
             self.driver.execute_script(
                 """
-                const questionNo = document.querySelector('.ques-no');
-                if (questionNo) {
-                    questionNo.remove();  // This removes the question number element from the DOM
-                }
-
-                const optionBadges = document.querySelectorAll('.badge-area');
-                optionBadges.forEach(badge => {
-                    badge.remove();  // Remove the badges
-                });
-
+                // Remove the solution login overlay (if any)
                 const solutionOverlay = document.querySelector('.solution-login-overlay');
                 if (solutionOverlay) {
-                    solutionOverlay.style.display = 'none';  // Hide solution overlay if exists
+                    solutionOverlay.remove();  // Remove the solution overlay element from the DOM
                 }
 
+                // Remove the solution block (if any)
                 const solutionBlock = document.querySelector('.qn-solution');
                 if (solutionBlock) {
-                    solutionBlock.style.display = 'none';  // Hide solution block if exists
+                    solutionBlock.remove();  // Remove the solution block element from the DOM
                 }
 
-                // Set the background color of all options to white
-                const options = document.querySelectorAll('.form-check-label');
+                // Remove the question number section (ques-no)
+                const questionNumberSection = document.querySelector('.ques-no');
+                if (questionNumberSection) {
+                    questionNumberSection.remove();  // Remove the question number and other details
+                }
+
+                // Set the background color of the question block to white
+                const questionBlock = document.querySelector('#' + arguments[0]);
+                if (questionBlock) {
+                    questionBlock.style.backgroundColor = 'white';  // Ensure background is white for the screenshot
+                }
+
+                // Make all form-check labels with option text background white
+                const formGroups = document.querySelectorAll('.form-check');
+                formGroups.forEach(function(formGroup) {
+                    formGroup.style.backgroundColor = 'white';  // Make the background white
+                    // Remove any badge area if present
+                    const badgeArea = formGroup.querySelectorAll('.badge-area');
+                    badgeArea.forEach(function(badge) {
+                        badge.remove();  // Remove badges like Correct, Wrong, Skipped
+                    });
+                });
+                 const options = document.querySelectorAll('.form-check-label');
                 options.forEach(option => {
                     option.style.backgroundColor = 'white';  // Make option background white
                 });
-                """
+                """,
+                qblock_id,  # Pass the question block id to the script
             )
 
-            # Step 5: Create separate folder for questions and answers (inside the title folder)
-            questions_folder = Path(self.screenshot_dir) / "questions"
-            os.makedirs(questions_folder, exist_ok=True)
+            # Step 5: Adjust viewport and scroll the question into full view
+            self.driver.execute_script(
+                "arguments[0].scrollIntoView({behavior: 'smooth', block: 'center'});",
+                question_li,
+            )
+            time.sleep(1)  # Let the browser adjust to the new position
 
-            answers_folder = Path(self.screenshot_dir) / "answers"
-            os.makedirs(answers_folder, exist_ok=True)
+            # Step 6: Create folder structure using test title
+            title = self.folder_name  # Get the test title
+            question_folder = os.path.join(os.getcwd(), "ModelPapers", title)
 
-            # Step 6: Screenshot of the question block
-            filename = f"Q_{number}.png"
-            path = questions_folder / filename
-            question_li.screenshot(str(path))
+            # Make sure the folder exists for each test title
+            os.makedirs(question_folder, exist_ok=True)
+
+            # Step 7: Take screenshot of the question block
+            filename = f"Q_{question_number}.png"  # Use question_number for filename
+            path = os.path.join(question_folder, filename)
+
+            # Ensure the screenshot captures the entire question block
+            question_li.screenshot(path)
 
             # ✅ Validate screenshot success
             if (
-                not path.exists() or path.stat().st_size < 1024
+                not os.path.exists(path) or os.path.getsize(path) < 1024
             ):  # Less than 1KB may be empty
                 logger.warning(
                     f"⚠️ Screenshot file {filename} missing or too small. Skipping this question."
@@ -233,128 +256,14 @@ class ExamScraper:
 
             logger.info(f"✅ Question screenshot saved: {path}")
 
-            # Step 7: Re-enable the solution block and solution overlay after the question screenshot is taken
-            self.driver.execute_script(
-                """
-                const solutionOverlay = document.querySelector('.solution-login-overlay');
-                if (solutionOverlay) {
-                    solutionOverlay.style.display = 'block';  // Re-enable solution overlay
-                }
-
-                const solutionBlock = document.querySelector('.qn-solution');
-                if (solutionBlock) {
-                    solutionBlock.style.display = 'block';  // Re-enable solution block
-                }
-                """
-            )
-
-            # Step 8: Take screenshot of the answer block
-            solution_block = question_li.find_elements(
-                By.CSS_SELECTOR, "div.qn-solution"
-            )
-            if solution_block:
-                solution_block = solution_block[0]  # Found solution block
-
-                # Beautify and capture the solution block
-                self.driver.execute_script(
-                    """ 
-                    const qblock = document.getElementById(arguments[0]);
-                    if (qblock) {
-                        const sol = qblock.querySelector('.qn-solution');
-                        if (sol) {
-                            sol.style.backgroundColor = 'white';
-                            sol.style.color = 'black';
-                            sol.className = '';
-                            sol.style.overflow = 'visible';
-                            sol.style.maxHeight = 'none';
-                            sol.style.padding = '20px';
-                            sol.querySelectorAll('*').forEach(el => {
-                                el.style.color = 'black';
-                                el.style.background = 'white';
-                            });
-                        }
-                    }
-                """,
-                    qblock_id,
-                )
-
-                # Take screenshot of the solution block
-                filename = f"ANS_{number}.png"
-                path = answers_folder / filename
-                solution_block.screenshot(str(path))
-
-                # ✅ Validate screenshot success
-                if (
-                    not path.exists() or path.stat().st_size < 1024
-                ):  # Less than 1KB may be empty
-                    logger.warning(
-                        f"⚠️ Screenshot file {filename} missing or too small. Skipping this question."
-                    )
-                    return None
-
-                logger.info(f"✅ Full solution screenshot saved: {path}")
-            else:
-                logger.warning(
-                    f"⚠️ No .qn-solution block found for question {qid}. Saving metadata with missing solution."
-                )
-
-            # Step 9: Extract correct option
-            correct_option = None
-            for label in question_li.find_elements(
-                By.CSS_SELECTOR, "label.form-check-label"
-            ):
-                if "thisIsCorrect" in label.get_attribute("class"):
-                    try:
-                        correct_option = label.find_element(
-                            By.CLASS_NAME, "optionIndex"
-                        ).text.strip()
-                        break
-                    except:
-                        pass
-
-            # Step 10: Prepare the metadata entry
-            metadata_entry = {
-                "question_number": number,  # Use extracted question number here
-                "image_filename": (
-                    filename if solution_block else f"ANS_{number}.png"
-                ),  # Save filename format for both cases
-                "type": "mcq",
-                "correct_option": correct_option
-                or "UNKNOWN",  # Always save the correct option (or UNKNOWN)
-            }
-
-            return metadata_entry
+            return None
 
         except Exception as e:
             logger.error(
-                f"❌ Failed solution screenshot for {button_id}: {e}", exc_info=True
+                f"❌ Failed to capture question screenshot for {button_id}: {e}",
+                exc_info=True,
             )
             raise
-
-    @retry_on_exception(max_retries=3, delay=2)
-    def save_answer_metadata(self, data_entry):
-        if not data_entry:
-            return
-        try:
-            if os.path.exists(self.json_path):
-                with open(self.json_path, "r", encoding="utf-8") as f:
-                    try:
-                        existing_data = json.load(f)
-                    except:
-                        existing_data = []
-            else:
-                existing_data = []
-
-            existing_data.append(data_entry)
-
-            with open(self.json_path, "w", encoding="utf-8") as f:
-                json.dump(existing_data, f, indent=2, ensure_ascii=False)
-
-            logger.info(
-                f"📝 Saved answer metadata for question {data_entry['question_number']} in JSON."
-            )
-        except Exception as e:
-            logger.error(f"❌ Failed to save metadata to JSON: {e}", exc_info=True)
 
     def run_scraper(self):
         title = self.extract_test_title()
@@ -364,20 +273,15 @@ class ExamScraper:
             logger.warning("Using fallback folder name.")
 
         # ✅ Screenshot folder: create full folder
-        self.screenshot_dir = os.path.join(os.getcwd(), "ModelPapers", self.folder_name)
-        os.makedirs(self.screenshot_dir, exist_ok=True)
-
-        # ✅ JSON path (file only, not a folder)
-        self.json_path = os.path.join(
-            os.getcwd(), "ModelPapers_Json", f"{self.folder_name}.json"
-        )
-        os.makedirs(os.path.dirname(self.json_path), exist_ok=True)
+        # self.screenshot_dir = os.path.join(
+        # os.getcwd(), "ModelPapers_chemistry", self.folder_name
+        # )
+        # os.makedirs(self.screenshot_dir, exist_ok=True)
 
         # 🔁 Process all questions
         ids = self.extract_question_ids()
         for qid in ids:
-            data = self.take_screenshot_of_question_and_answer(qid)
-            self.save_answer_metadata(data)
+            self.take_screenshot_of_question(qid)
 
         self.close()
 
@@ -392,14 +296,11 @@ def main():
 
             # Step 2: Build expected paths
             screenshots_folder = os.path.join(
-                os.getcwd(), "ModelPapers_Solutions_chapterwise", title
-            )
-            json_file_path = os.path.join(
-                os.getcwd(), "ModelPapers__chapterwise_JSON", f"{title}.json"
+                os.getcwd(), "ModelPapers_Solutions_Physics", title
             )
 
-            # Step 3: If both exist, skip scraping
-            if os.path.exists(screenshots_folder) and os.path.exists(json_file_path):
+            # Step 3: If already scraped, skip
+            if os.path.exists(screenshots_folder):
                 logger.info(f"🟡 Skipping already scraped test: '{title}'")
                 continue
 
